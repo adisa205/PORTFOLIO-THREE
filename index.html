@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+
+<html lang="en" data-theme="light">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="Origbo David — Full-Stack Web Developer &amp; Digital Builder in Lagos, Nigeria." />
+
+  <title>Origbo David — Full-Stack Web Developer &amp; Digital Builder</title>
+
+
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+
+
+  <!-- Stylesheet -->
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- Custom Circle Mouse Cursor -->
+
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+
+    <span class="cursor-label" id="cursorLabel"></span>
+
+  </div>
+
+
+
+  <!-- Mobile Navigation Drawer -->
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+
+    <div class="mobile-drawer-top">
+
+      <a href="#home" class="brand-mark mobile-brand">Origbo David&reg;</a>
+
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+
+    </div>
+
+    <nav class="mobile-nav-list">
+
+      <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+
+      <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+
+      <a href="#projects" class="mobile-nav-link" data-section="projects">Projects (7)</a>
+
+      <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+
+      <a href="#faq" class="mobile-nav-link" data-section="faq">FAQ</a>
+
+      <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+
+    </nav>
+
+    <div class="mobile-drawer-footer">
+
+      <a href="https://wa.me/2349063762229" target="_blank" rel="noopener noreferrer" class="btn-pill mobile-cta magnetic" data-cursor="WhatsApp">
+
+        <span>Chat on WhatsApp</span>
+
+        <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+      </a>
+
+    </div>
+
+  </aside>
+
+
+
+  <!-- Sticky Top Navigation Bar -->
+
+  <header class="site-header" id="siteHeader">
+
+    <div class="container header-inner">
+
+      <a href="#home" class="brand-mark magnetic" data-cursor="Home">Origbo David&reg;</a>
+
+
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+
+        <a href="#about" class="nav-link" data-section="about">About</a>
+
+        <a href="#projects" class="nav-link" data-section="projects">Projects (7)</a>
+
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+
+        <a href="#faq" class="nav-link" data-section="faq">FAQ</a>
+
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+
+      </nav>
+
+
+
+      <div class="header-controls">
+
+        <div class="live-clock" aria-label="Local Clock">
+
+          <span class="clock-dot" aria-hidden="true"></span>
+
+          <span id="liveClock">12:00:00 AM</span>
+
+        </div>
+
+
+
+        <button type="button" class="theme-toggle magnetic" id="themeToggle" aria-label="Toggle light or dark theme" data-cursor="Theme">
+
+          <span id="themeIcon" aria-hidden="true">&#9790;</span>
+
+        </button>
+
+
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+
+          <span></span>
+
+          <span></span>
+
+          <span></span>
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+    <!-- HERO SECTION (#home) — Full-Bleed Terracotta Editorial Canvas Matching Image Layout -->
+
+    <section id="home" class="hero-editorial">
+
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="hero-watermark" aria-hidden="true">DEVELOPER</div>
+
+
+
+      <div class="container hero-stage">
+
+        <div class="hero-top-meta reveal">
+
+          <div class="hero-status-pill">
+
+            <span class="clock-dot" aria-hidden="true"></span>
+
+            <span>Lagos, Nigeria &bull; Available for Freelance &amp; Roles</span>
+
+          </div>
+
+          <p class="hero-side-statement">
+
+            I BUILD RESPONSIVE WEBSITES &amp; WEB APPS THAT ARE CLEAR, FAST AND IMPACTFUL
+
+          </p>
+
+        </div>
+
+
+
+        <div class="hero-centerpiece">
+
+          <!-- Center Portrait Framing Matching Reference Image -->
+
+          <div class="hero-portrait-wrap tilt-card" data-cursor="Origbo David">
+
+            <img src="portrait.png" alt="Origbo David — Full-Stack Web Developer" class="hero-portrait-img" />
+
+          </div>
+
+
+
+          <!-- Floating Side Card Matching Reference Image Right Inset -->
+
+          <aside class="hero-floating-card tilt-card" aria-label="Developer Summary Card">
+
+            <div class="floating-card-head">
+
+              <span>Let's Build</span>
+
+              <span class="floating-card-badge">FAST</span>
+
+            </div>
+
+            <div class="floating-card-body">
+
+              <img src="portrait.png" alt="Origbo David mini avatar" class="floating-avatar" />
+
+              <div class="floating-card-text">
+
+                <strong>Origbo David</strong>
+
+                <span>Full-Stack Web Dev</span>
+
+              </div>
+
+              <a href="#contact" class="floating-card-arrow" aria-label="Jump to contact" data-cursor="Hire Me">&#8599;</a>
+
+            </div>
+
+            <div class="floating-stack-pills">
+
+              <span>HTML / CSS / JS</span>
+
+              <span>React &amp; Node.js</span>
+
+              <span>PHP &amp; MySQL</span>
+
+            </div>
+
+          </aside>
+
+
+
+          <!-- Giant Display Typography Over Base of Hero Matching Reference Image -->
+
+          <div class="hero-display-block reveal">
+
+            <div class="hero-greeting-line">Hey, I'm Origbo David. &bull; &copy;2026</div>
+
+            <h1 class="hero-giant-name">ORIGBO DAVID</h1>
+
+            <p class="hero-sub-caption">
+
+              Full-Stack Web Developer &amp; Digital Builder &mdash; crafting portfolios, business platforms, e-commerce storefronts, and web apps.
+
+            </p>
+
+            <div class="hero-actions">
+
+              <a href="#projects" class="hero-btn-solid magnetic" data-cursor="7 Projects">
+
+                <span>Explore 7 Projects</span>
+
+                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+              </a>
+
+              <a href="https://wa.me/2349063762229" target="_blank" rel="noopener noreferrer" class="hero-btn-ghost magnetic" data-cursor="WhatsApp">
+
+                <span>Chat on WhatsApp</span>
+
+                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- Bottom Hero Stats Bar -->
+
+        <div class="hero-bottom-stats reveal">
+
+          <div class="hero-stat-item">
+
+            <strong>7+</strong>
+
+            <span>Projects Built</span>
+
+          </div>
+
+          <div class="hero-stat-item">
+
+            <strong>Fast</strong>
+
+            <span>Delivery Speed</span>
+
+          </div>
+
+          <div class="hero-stat-item">
+
+            <strong>100%</strong>
+
+            <span>Responsive &amp; Netlify Ready</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- STACK & CAPABILITY STRIP (Directly Below Hero Like Reference Image) -->
+
+    <section class="stack-strip" aria-label="Core Stack & Solutions">
+
+      <div class="container stack-strip-inner">
+
+        <span class="strip-label">BUILT FOR CLIENTS &amp; TEAMS</span>
+
+        <div class="strip-logos">
+
+          <span>HTML / CSS / JS</span>
+
+          <span>REACT &amp; NODE.JS</span>
+
+          <span>PHP &amp; MYSQL</span>
+
+          <span>NETLIFY DEPLOY</span>
+
+          <span>RESPONSIVE UI</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ABOUT SECTION (#about) -->
+
+    <section id="about" class="section-block about-section">
+
+      <div class="container">
+
+        <div class="section-kicker reveal">
+
+          <span class="kicker-star" aria-hidden="true">&#10043;</span>
+
+          <span>ABOUT ORIGBO DAVID</span>
+
+        </div>
+
+
+
+        <div class="about-layout">
+
+          <div class="about-left reveal">
+
+            <div class="about-photo-frame tilt-card" data-cursor="Origbo David">
+
+              <img src="portrait.png" alt="Origbo David profile photo" class="about-photo" />
+
+              <span class="photo-tag photo-tag-top">Origbo David</span>
+
+              <span class="photo-tag photo-tag-bottom">Web Developer</span>
+
+            </div>
+
+
+
+            <div class="about-identity-bar">
+
+              <div class="identity-text">
+
+                <strong>Origbo David</strong>
+
+                <span>&mdash; Lagos, Nigeria</span>
+
+              </div>
+
+              <div class="identity-links">
+
+                <a href="https://github.com/adisa205" target="_blank" rel="noopener noreferrer" data-cursor="GitHub">GitHub</a>
+
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" data-cursor="LinkedIn">LinkedIn</a>
+
+                <a href="mailto:origbodavid1234@gmail.com" data-cursor="Email">Email</a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="about-right reveal">
+
+            <h2 class="section-headline">
+
+              MY IMPACT THROUGH <span class="headline-accent">WEB ENGINEERING</span>
+
+            </h2>
+
+            <p class="about-copy">
+
+              I'm Origbo David, a Full-Stack Web Developer &amp; Digital Builder based in Lagos, Nigeria. I create responsive portfolios, business websites, e-commerce storefronts, and practical web applications for business owners, e-commerce brands, students, and individuals.
+
+            </p>
+
+            <p class="about-copy">
+
+              I'm also available for web developer roles and internships where I can contribute clean front-end craft, reliable back-end APIs and database integrations, and disciplined shipping.
+
+            </p>
+
+
+
+            <div class="about-cta-row">
+
+              <a href="#contact" class="btn-pill magnetic" data-cursor="Contact">
+
+                <span>Start A Conversation</span>
+
+                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+              </a>
+
+            </div>
+
+
+
+            <!-- 2x2 Bento Stats -->
+
+            <div class="about-bento-grid">
+
+              <div class="bento-stat lift-card">
+
+                <span class="bento-big-num">7+</span>
+
+                <span class="bento-caption">Featured web builds across portfolios, business, e-commerce &amp; apps</span>
+
+              </div>
+
+              <div class="bento-stat lift-card">
+
+                <span class="bento-big-num">10+</span>
+
+                <span class="bento-caption">Core web languages, frameworks, databases &amp; hosting tools</span>
+
+              </div>
+
+              <div class="bento-stat lift-card">
+
+                <span class="bento-big-num">100%</span>
+
+                <span class="bento-caption">Responsive layouts &amp; static Netlify deployment readiness</span>
+
+              </div>
+
+              <div class="bento-stat bento-pills-box lift-card">
+
+                <span class="mini-pill">Responsive UI</span>
+
+                <span class="mini-pill">Fast Load</span>
+
+                <span class="mini-pill">SEO Ready</span>
+
+                <span class="mini-pill">Clean Code</span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- PROJECTS SECTION (#projects — 7 Projects) -->
+
+    <section id="projects" class="section-block projects-section">
+
+      <div class="container">
+
+        <div class="projects-top reveal">
+
+          <div>
+
+            <div class="section-kicker">
+
+              <span class="kicker-star" aria-hidden="true">&#10043;</span>
+
+              <span>PORTFOLIO SHOWCASE</span>
+
+            </div>
+
+            <h2 class="section-headline">OUR <span class="headline-accent">PROJECTS.</span> (7)</h2>
+
+          </div>
+
+
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+
+            <button type="button" class="filter-btn active" data-filter="all">All (7)</button>
+
+            <button type="button" class="filter-btn" data-filter="portfolio">Portfolio</button>
+
+            <button type="button" class="filter-btn" data-filter="business">Business</button>
+
+            <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+
+            <button type="button" class="filter-btn" data-filter="webapp">Web Apps</button>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="projects-stack">
+
+          <!-- 1 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="portfolio"
+
+            data-title="Personal & Student Brand Portfolio"
+
+            data-url="https://origbodavida.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-terracotta">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">Portfolio</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Personal & Student Brand Portfolio preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Personal & Student Brand Portfolio preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Personal & Student Brand Portfolio preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">01 / PORTFOLIO</span>
+
+              <h3 class="project-name">Personal &amp; Student Brand Portfolio</h3>
+
+              <p class="project-summary">
+
+                Responsive personal and academic brand site built for clear storytelling, project presentation, and fast static delivery on Netlify.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>HTML5</span>
+
+                <span>CSS3</span>
+
+                <span>JavaScript</span>
+
+                <span>Netlify</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavida.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 2 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="portfolio"
+
+            data-title="Visual Designer & Agency Showcase"
+
+            data-url="https://origbodavidb.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-burnt">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">Portfolio</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Visual Designer & Agency Showcase preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Visual Designer & Agency Showcase preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Visual Designer & Agency Showcase preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">02 / PORTFOLIO</span>
+
+              <h3 class="project-name">Visual Designer &amp; Agency Showcase</h3>
+
+              <p class="project-summary">
+
+                Structured creative showcase highlighting visual case studies, capabilities, and client inquiry flows across desktop and mobile.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>React</span>
+
+                <span>CSS Grid</span>
+
+                <span>JavaScript</span>
+
+                <span>Git</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavidb.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 3 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="business"
+
+            data-title="Corporate Consulting & Services Platform"
+
+            data-url="https://origbodavidc.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-crimson-warm">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">Business</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Corporate Consulting & Services Platform preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Corporate Consulting & Services Platform preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Corporate Consulting & Services Platform preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">03 / BUSINESS</span>
+
+              <h3 class="project-name">Corporate Consulting &amp; Services Platform</h3>
+
+              <p class="project-summary">
+
+                Business platform structured around service pillars, credibility proof points, and direct consultation outreach.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>HTML5</span>
+
+                <span>CSS3</span>
+
+                <span>PHP</span>
+
+                <span>JavaScript</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavidc.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 4 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="business"
+
+            data-title="Local Service & Real Estate Landing Page"
+
+            data-url="https://origbodavidd.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-amber-warm">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">Business</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Local Service & Real Estate Landing Page preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Local Service & Real Estate Landing Page preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Local Service & Real Estate Landing Page preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">04 / BUSINESS</span>
+
+              <h3 class="project-name">Local Service &amp; Real Estate Landing Page</h3>
+
+              <p class="project-summary">
+
+                Focused landing experience designed to showcase properties or local services, answer key questions early, and convert leads.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>HTML5</span>
+
+                <span>Tailwind / CSS</span>
+
+                <span>JavaScript</span>
+
+                <span>Netlify</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavidd.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 5 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="ecommerce"
+
+            data-title="Modern Retail & Fashion Storefront"
+
+            data-url="https://origbodavide.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-terracotta">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">E-Commerce</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Modern Retail & Fashion Storefront preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Modern Retail & Fashion Storefront preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Modern Retail & Fashion Storefront preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">05 / E-COMMERCE</span>
+
+              <h3 class="project-name">Modern Retail &amp; Fashion Storefront</h3>
+
+              <p class="project-summary">
+
+                Contemporary retail storefront with product collection layouts, interactive shopping state, and REST API integration readiness.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>React</span>
+
+                <span>JavaScript (ES6+)</span>
+
+                <span>CSS3</span>
+
+                <span>REST API</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavide.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 6 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="ecommerce"
+
+            data-title="Multi-Category Product Catalog & Order System"
+
+            data-url="https://origbodavidf.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-burnt">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">E-Commerce</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Multi-Category Product Catalog & Order System preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Multi-Category Product Catalog & Order System preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Multi-Category Product Catalog & Order System preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">06 / E-COMMERCE</span>
+
+              <h3 class="project-name">Multi-Category Product Catalog &amp; Order System</h3>
+
+              <p class="project-summary">
+
+                Multi-category catalog and order workflow built for browsing varied inventories, filtering items, and connecting to MySQL data.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>PHP</span>
+
+                <span>MySQL</span>
+
+                <span>JavaScript</span>
+
+                <span>HTML/CSS</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavidf.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+
+          <!-- 7 -->
+
+          <article
+
+            class="project-row lift-card tilt-card reveal"
+
+            data-category="webapp"
+
+            data-title="Task, Workflow & Client Management Web App"
+
+            data-url="https://origbodavidg.netlify.app"
+
+            data-cursor="Open Site"
+
+          >
+
+            <div class="project-backdrop bg-crimson-warm">
+
+              <div class="mockup-frame slide-showcase">
+
+                <div class="mockup-bar">
+
+                  <div class="window-dots" aria-hidden="true">
+
+                    <span class="dot dot-r"></span>
+
+                    <span class="dot dot-y"></span>
+
+                    <span class="dot dot-g"></span>
+
+                  </div>
+
+                  <span class="mockup-badge">Web Apps</span>
+
+                </div>
+
+                <div class="slide-viewport">
+
+                  <img src="portrait.png" alt="Task, Workflow & Client Management Web App preview slide 1" class="slide-img active" />
+
+                  <img src="portrait.png" alt="Task, Workflow & Client Management Web App preview slide 2" class="slide-img" />
+
+                  <img src="portrait.png" alt="Task, Workflow & Client Management Web App preview slide 3" class="slide-img" />
+
+                </div>
+
+                <div class="slide-nav">
+
+                  <button type="button" class="slide-arrow prev-slide" aria-label="Previous slide">&lsaquo;</button>
+
+                  <div class="slide-dots" aria-hidden="true">
+
+                    <span class="s-dot active"></span>
+
+                    <span class="s-dot"></span>
+
+                    <span class="s-dot"></span>
+
+                  </div>
+
+                  <span class="slide-counter">1 / 3</span>
+
+                  <button type="button" class="slide-arrow next-slide" aria-label="Next slide">&rsaquo;</button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="project-details">
+
+              <span class="project-num">07 / WEB APPS</span>
+
+              <h3 class="project-name">Task, Workflow &amp; Client Management Web App</h3>
+
+              <p class="project-summary">
+
+                Productivity web application for tracking tasks, client milestones, and team workflows with a Node.js &amp; Express back-end structure.
+
+              </p>
+
+              <div class="project-stack">
+
+                <span>React</span>
+
+                <span>Node.js</span>
+
+                <span>Express</span>
+
+                <span>Git</span>
+
+              </div>
+
+              <div class="project-cta-group">
+
+                <a href="https://origbodavidg.netlify.app" target="_blank" rel="noopener noreferrer" class="project-visit-link" data-cursor="Visit Site">
+
+                  <span>Visit Live Site</span>
+
+                  <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+                </a>
+
+                <button type="button" class="request-similar-btn">Request Similar Build</button>
+
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- SKILLS SECTION (#skills — Editorial Bento Band) -->
+
+    <section id="skills" class="section-block skills-band">
+
+      <div class="container">
+
+        <div class="section-kicker light-kicker reveal">
+
+          <span class="kicker-star" aria-hidden="true">&#10043;</span>
+
+          <span>SKILLS &amp; CAPABILITIES</span>
+
+        </div>
+
+        <h2 class="section-headline light-headline reveal">
+
+          FULL-STACK CRAFT &amp; <span class="headline-light-accent">DELIVERY</span>
+
+        </h2>
+
+
+
+        <div class="skills-bento">
+
+          <div class="skills-columns">
+
+            <div class="skills-pair">
+
+              <div class="skill-box lift-card reveal">
+
+                <h3>Frontend Development</h3>
+
+                <p>Responsive interfaces, semantic structure, and interactive UI polish across devices.</p>
+
+                <div class="skill-badges">
+
+                  <span>HTML5</span>
+
+                  <span>CSS3</span>
+
+                  <span>JavaScript (ES6+)</span>
+
+                  <span>React</span>
+
+                  <span>CSS Grid</span>
+
+                </div>
+
+              </div>
+
+
+
+              <div class="skill-box lift-card reveal">
+
+                <h3>Backend &amp; Databases</h3>
+
+                <p>Server-side routing, API endpoints, and structured database storage for web systems.</p>
+
+                <div class="skill-badges">
+
+                  <span>Node.js</span>
+
+                  <span>Express</span>
+
+                  <span>PHP</span>
+
+                  <span>MySQL</span>
+
+                  <span>REST APIs</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="skills-pair">
+
+              <div class="skill-box lift-card reveal">
+
+                <h3>Version Control &amp; Hosting</h3>
+
+                <p>Clean Git workflows and reliable deployment on static and cloud hosting platforms.</p>
+
+                <div class="skill-badges">
+
+                  <span>Git</span>
+
+                  <span>GitHub</span>
+
+                  <span>Netlify</span>
+
+                  <span>Responsive QA</span>
+
+                </div>
+
+              </div>
+
+
+
+              <div class="skill-box lift-card reveal">
+
+                <h3>What I Can Build For You</h3>
+
+                <p>Practical web solutions tailored to business owners, e-commerce brands, students, and teams.</p>
+
+                <div class="skill-badges">
+
+                  <span>Portfolios</span>
+
+                  <span>Business Sites</span>
+
+                  <span>E-Commerce</span>
+
+                  <span>Client Web Apps</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="skill-tall-cta lift-card reveal">
+
+            <span class="tall-cta-tag">READY TO SHIP</span>
+
+            <h3>Ready For Deployment &mdash; Let's Create Impact</h3>
+
+            <p>
+
+              Have a project brief, a similar build in mind, or a web developer role or internship opening? Let's get started.
+
+            </p>
+
+            <a href="#contact" class="btn-white magnetic" data-cursor="Start Project">
+
+              <span>Start A Project</span>
+
+              <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- FAQ SECTION (#faq) -->
+
+    <section id="faq" class="section-block faq-section">
+
+      <div class="container">
+
+        <div class="section-kicker reveal">
+
+          <span class="kicker-star" aria-hidden="true">&#10043;</span>
+
+          <span>FREQUENTLY ASKED QUESTIONS</span>
+
+        </div>
+
+        <h2 class="section-headline reveal">ANSWERS FOR <span class="headline-accent">CLIENTS &amp; TEAMS</span></h2>
+
+
+
+        <div class="faq-layout">
+
+          <div class="faq-cta-card reveal">
+
+            <h3>Got questions about working together?</h3>
+
+            <p>
+
+              Reach out directly for freelance web builds, custom adjustments, or web developer roles and internships.
+
+            </p>
+
+            <a href="#contact" class="btn-white magnetic" data-cursor="Ask Now">
+
+              <span>Ask Origbo David</span>
+
+              <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+            </a>
+
+          </div>
+
+
+
+          <div class="faq-list reveal">
+
+            <div class="faq-item">
+
+              <button type="button" class="faq-question" aria-expanded="false">
+
+                <span>What kinds of projects do you build?</span>
+
+                <span class="faq-icon" aria-hidden="true">+</span>
+
+              </button>
+
+              <div class="faq-answer">
+
+                <p>
+
+                  I build personal and student portfolios, business and agency sites, real estate or local service landing pages, e-commerce storefronts and catalogs, and task or client workflow web apps.
+
+                </p>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+              <button type="button" class="faq-question" aria-expanded="false">
+
+                <span>Are you looking for freelance clients, full-time roles, or internships?</span>
+
+                <span class="faq-icon" aria-hidden="true">+</span>
+
+              </button>
+
+              <div class="faq-answer">
+
+                <p>
+
+                  All three. I work with freelance clients on custom web builds and am actively open to junior/full-stack web developer roles and internships.
+
+                </p>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+              <button type="button" class="faq-question" aria-expanded="false">
+
+                <span>What happens when I click "Request Similar Build"?</span>
+
+                <span class="faq-icon" aria-hidden="true">+</span>
+
+              </button>
+
+              <div class="faq-answer">
+
+                <p>
+
+                  It smoothly scrolls to the contact section and pre-fills the subject line with that project title so you can share your requirements right away.
+
+                </p>
+
+              </div>
+
+            </div>
+
+
+
+            <div class="faq-item">
+
+              <button type="button" class="faq-question" aria-expanded="false">
+
+                <span>Are these files ready for static hosting on Netlify?</span>
+
+                <span class="faq-icon" aria-hidden="true">+</span>
+
+              </button>
+
+              <div class="faq-answer">
+
+                <p>
+
+                  Yes. The structure uses standard HTML5, CSS3, and vanilla JavaScript with relative asset paths so it deploys cleanly on Netlify.
+
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- CONTACT & FOOTER SECTION (#contact) -->
+
+    <section id="contact" class="section-block contact-section">
+
+      <div class="container">
+
+        <div class="section-kicker reveal">
+
+          <span class="kicker-star" aria-hidden="true">&#10043;</span>
+
+          <span>CONTACT &amp; LINKS</span>
+
+        </div>
+
+        <h2 class="section-headline reveal">REACH OUT TO <span class="headline-accent">ORIGBO DAVID</span></h2>
+
+
+
+        <div class="contact-layout">
+
+          <div class="contact-cards reveal">
+
+            <a href="mailto:origbodavid1234@gmail.com" class="contact-card lift-card" data-cursor="Email">
+
+              <span class="contact-card-label">Email</span>
+
+              <span class="contact-card-val">origbodavid1234@gmail.com</span>
+
+            </a>
+
+
+
+            <a href="https://wa.me/2349063762229" target="_blank" rel="noopener noreferrer" class="contact-card lift-card" data-cursor="WhatsApp">
+
+              <span class="contact-card-label">WhatsApp</span>
+
+              <span class="contact-card-val">+234 906 376 2229</span>
+
+            </a>
+
+
+
+            <a href="https://github.com/adisa205" target="_blank" rel="noopener noreferrer" class="contact-card lift-card" data-cursor="GitHub">
+
+              <span class="contact-card-label">GitHub</span>
+
+              <span class="contact-card-val">github.com/adisa205</span>
+
+            </a>
+
+
+
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card lift-card" data-cursor="LinkedIn">
+
+              <span class="contact-card-label">LinkedIn</span>
+
+              <span class="contact-card-val">David Origbo</span>
+
+            </a>
+
+          </div>
+
+
+
+          <form id="contactForm" class="contact-form-box reveal">
+
+            <h3>Direct Message Form</h3>
+
+            <p class="form-note">
+
+              Opens your email composer addressed to <strong>origbodavid1234@gmail.com</strong> with your subject and message filled in.
+
+            </p>
+
+
+
+            <div class="field-group">
+
+              <label for="senderName">Your Name</label>
+
+              <input type="text" id="senderName" name="senderName" placeholder="Your name" required />
+
+            </div>
+
+
+
+            <div class="field-group">
+
+              <label for="senderEmail">Your Email</label>
+
+              <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required />
+
+            </div>
+
+
+
+            <div class="field-group">
+
+              <label for="projectSubject">Subject</label>
+
+              <input type="text" id="projectSubject" name="projectSubject" placeholder="Project build, inquiry, or role" required />
+
+            </div>
+
+
+
+            <div class="field-group">
+
+              <label for="projectMessage">Message</label>
+
+              <textarea id="projectMessage" name="projectMessage" rows="4" placeholder="Share your project details or opportunity..." required></textarea>
+
+            </div>
+
+
+
+            <button type="submit" class="btn-pill submit-full magnetic" data-cursor="Send Mail">
+
+              <span>Send via Email Composer</span>
+
+              <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+
+            </button>
+
+          </form>
+
+        </div>
+
+
+
+        <!-- Numbered Footer Tiles & Copyright -->
+
+        <footer class="site-footer">
+
+          <div class="footer-tiles">
+
+            <a href="#home" class="footer-tile lift-card" data-cursor="Home">
+
+              <span class="tile-index">01</span>
+
+              <span class="tile-title">Home</span>
+
+            </a>
+
+            <a href="#about" class="footer-tile lift-card" data-cursor="About">
+
+              <span class="tile-index">02</span>
+
+              <span class="tile-title">About</span>
+
+            </a>
+
+            <a href="#projects" class="footer-tile lift-card" data-cursor="Projects">
+
+              <span class="tile-index">03</span>
+
+              <span class="tile-title">Projects (7)</span>
+
+            </a>
+
+            <a href="#skills" class="footer-tile lift-card" data-cursor="Tech Stack">
+
+              <span class="tile-index">04</span>
+
+              <span class="tile-title">Tech Stack</span>
+
+            </a>
+
+          </div>
+
+
+
+          <div class="footer-legal">
+
+            <span>&copy; <span id="yearSpan">2026</span> Origbo David. All rights reserved.</span>
+
+            <span>Lagos, Nigeria &bull; Web Developer</span>
+
+          </div>
+
+        </footer>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- Script -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
